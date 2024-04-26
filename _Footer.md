@@ -1,0 +1,1 @@
+![](https://github.com/rosrob/TecnoXpress/blob/main/FrontEnd/media/bannerEmpresa.png)
