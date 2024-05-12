@@ -4,7 +4,11 @@ En esta sección se encuentran distintas páginas categorizadas según los Sprin
 
 ## Integrantes
 
+## Scrum Master
 * Andrea Paola Testa
+
+## Development Team
+
 * Franco Daniel Vega
 * Valentina Tachini
 * Erica Vanina Robledo
