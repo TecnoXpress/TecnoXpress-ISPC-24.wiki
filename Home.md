@@ -4,10 +4,10 @@ En esta sección se encuentran distintas páginas categorizadas según los Sprin
 
 ## Integrantes
 
-## Scrum Master
+### Scrum Master
 * Andrea Paola Testa
 
-## Development Team
+### Equipo de desarrollo
 
 * Franco Daniel Vega
 * Valentina Tachini
